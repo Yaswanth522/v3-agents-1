@@ -184,14 +184,18 @@
     </div>
   </main>
 
-  <script src="https://cdn.yellowmessenger.com/plugin/widget-v3/prod/dist/loader.umd.js"></script>
   <script type="text/javascript">
-    ChatWidget.init({
-      yellowMessenger: {
-        botId: "x1775543313660",
-        host: "https://r4.nexus.yellow.ai",
-      },
-    });
+    (function () {
+      var e = document.createElement("script");
+      e.src = "https://cdn.yellowmessenger.com/plugin/widget-v3/prod/dist/loader.umd.js";
+      e.async = !0;
+      e.onload = function () {
+        ChatWidget.init({
+          yellowMessenger: { botId: "x1777301866884", host: "https://r4.nexus.yellow.ai" },
+        });
+      };
+      document.head.appendChild(e);
+    })();
   </script>
 </body>
 </html>
